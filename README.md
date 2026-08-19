@@ -1,0 +1,2 @@
+# SmartCube
+Projeto integrador
